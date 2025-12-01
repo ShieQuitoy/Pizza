@@ -1,0 +1,165 @@
+.hero-shell {
+  padding: 3rem;
+  border-radius: 2rem;
+  background: #ffffff;
+  border: 1px solid rgba(15, 10, 5, 0.05);
+  box-shadow: 0 20px 60px rgba(15, 10, 5, 0.08);
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 2.5rem;
+}
+
+.hero-copy .eyebrow {
+  font-size: 0.85rem;
+  letter-spacing: 0.3rem;
+  text-transform: uppercase;
+  color: rgba(31, 27, 22, 0.5);
+}
+
+.hero-copy h2 {
+  font-size: clamp(2.3rem, 5vw, 3.4rem);
+  margin: 1rem 0;
+  line-height: 1.2;
+}
+
+.hero-copy .body {
+  max-width: 50ch;
+  font-size: 1.05rem;
+  color: rgba(31, 27, 22, 0.75);
+}
+
+.hero-actions {
+  margin-top: 2rem;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.hero-actions button {
+  padding: 0.85rem 1.7rem;
+  border-radius: 999px;
+  border: none;
+  font-weight: 600;
+}
+
+.hero-actions .primary {
+  background: #1f1b16;
+  color: #f6f2eb;
+}
+
+.hero-actions .secondary {
+  background: transparent;
+  border: 1px solid rgba(31, 27, 22, 0.25);
+  color: #1f1b16;
+}
+
+.hero-side {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.hero-metrics {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  padding-left: 1.5rem;
+  border-left: 1px solid rgba(31, 27, 22, 0.08);
+}
+
+.hero-metrics p {
+  text-transform: uppercase;
+  letter-spacing: 0.15rem;
+  font-size: 0.75rem;
+  color: rgba(31, 27, 22, 0.6);
+  margin: 0;
+}
+
+.hero-metrics h3 {
+  font-size: 1.6rem;
+  margin: 0.2rem 0 0;
+}
+
+.hero-carousel {
+  border-radius: 1.6rem;
+  border: 1px solid rgba(31, 27, 22, 0.08);
+  padding: 1.5rem;
+  background: linear-gradient(145deg, #fefcfa, #f5efe8);
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  min-height: 420px;
+}
+
+.promo-image {
+  border-radius: 1.2rem;
+  overflow: hidden;
+  height: 280px;
+  box-shadow: 0 15px 30px rgba(31, 27, 22, 0.18);
+}
+
+.promo-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.promo-card .badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.2rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(31, 27, 22, 0.08);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2rem;
+}
+
+.promo-card h4 {
+  margin: 0.8rem 0 0.4rem;
+  font-size: 1.2rem;
+}
+
+.promo-card p {
+  margin: 0;
+  color: rgba(31, 27, 22, 0.75);
+}
+
+.carousel-controls {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.carousel-controls .dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  border: none;
+  background: rgba(31, 27, 22, 0.2);
+  cursor: pointer;
+  transition: width 0.2s ease, background 0.2s ease;
+}
+
+.carousel-controls .dot.active {
+  width: 28px;
+  background: #1f1b16;
+}
+
+@media (max-width: 900px) {
+  .hero-shell {
+    grid-template-columns: 1fr;
+    padding: 2rem;
+  }
+
+  .hero-metrics {
+    border-left: none;
+    border-top: 1px solid rgba(31, 27, 22, 0.08);
+    padding-left: 0;
+    padding-top: 1.5rem;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+

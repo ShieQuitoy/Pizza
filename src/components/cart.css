@@ -1,0 +1,125 @@
+.cart-shell {
+  margin-top: 3rem;
+  border-radius: 1.8rem;
+  border: 1px solid rgba(31, 27, 22, 0.08);
+  background: #fff;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  box-shadow: 0 15px 40px rgba(31, 27, 22, 0.08);
+}
+
+.cart-shell.empty {
+  text-align: center;
+  color: rgba(31, 27, 22, 0.6);
+  padding: 2.5rem;
+}
+
+.cart-shell header,
+.cart-shell footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.cart-shell .ghost {
+  border: 1px solid rgba(31, 27, 22, 0.2);
+  background: transparent;
+  color: #1f1b16;
+  border-radius: 999px;
+  padding: 0.4rem 1rem;
+}
+
+.cart-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.cart-lines article {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(31, 27, 22, 0.08);
+}
+
+.cart-lines h4 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.cart-lines p,
+.cart-lines small {
+  margin: 0.15rem 0;
+  color: rgba(31, 27, 22, 0.65);
+}
+
+.line-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.6rem;
+}
+
+.quantity-chip {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  border: 1px solid rgba(31, 27, 22, 0.2);
+  overflow: hidden;
+}
+
+.quantity-chip button {
+  background: transparent;
+  border: none;
+  color: inherit;
+  width: 32px;
+  height: 32px;
+}
+
+.quantity-chip span {
+  padding: 0 0.6rem;
+}
+
+.cart-shell footer {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.cart-shell footer > div {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.35rem 0;
+}
+
+.cart-shell footer button {
+  margin-top: 1rem;
+  border: none;
+  border-radius: 999px;
+  padding: 0.9rem;
+  background: #1f1b16;
+  font-weight: 600;
+  color: #f6f2eb;
+}
+
+.total-line h3 {
+  margin: 0.3rem 0 0;
+  font-size: 1.9rem;
+}
+
+@media (max-width: 900px) {
+  .cart-lines article {
+    grid-template-columns: 1fr;
+  }
+
+  .line-controls {
+    align-items: flex-start;
+  }
+}
+
